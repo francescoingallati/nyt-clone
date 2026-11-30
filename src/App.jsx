@@ -1,4 +1,22 @@
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import Layout from './components/Layout';
+import Home from './pages/Home';
+import Section from './pages/Section';
+import Search from './pages/Search';
+import Saved from './pages/Saved';
+
 function App() {
-  return <h1>NYT Clone</h1>;
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route element={<Layout />}>
+          <Route path="/" element={<Home />} />
+          <Route path="/section/:name" element={<Section />} />
+          <Route path="/search" element={<Search />} />
+          <Route path="/saved" element={<Saved />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
+  );
 }
 export default App;
