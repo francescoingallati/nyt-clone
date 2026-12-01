@@ -1,0 +1,86 @@
+{
+  "status": "OK",
+  "num_results": 5,
+  "results": [
+    {
+      "section": "science",
+      "title": "Astronomers Spot a Rare Planet Orbiting Two Stars",
+      "abstract": "The discovery could explain how planets form in complex systems.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Elena Gomez",
+      "published_date": "2026-12-01T08:00:00-05:00",
+      "uri": "nyt://article/science-001",
+      "multimedia": [
+        {
+          "url": "https://picsum.photos/seed/science1/600/400",
+          "caption": "science"
+        }
+      ],
+      "id": 1
+    },
+    {
+      "section": "world",
+      "title": "Elections in Brazil Draw Record Turnout",
+      "abstract": "Voters lined up for hours in a closely watched contest.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Lucas Ferreira",
+      "published_date": "2026-12-01T08:00:00-05:00",
+      "uri": "nyt://article/world-002",
+      "multimedia": [
+        {
+          "url": "https://picsum.photos/seed/world2/600/400",
+          "caption": "world"
+        }
+      ],
+      "id": 2
+    },
+    {
+      "section": "technology",
+      "title": "How AI Assistants Are Changing Homework",
+      "abstract": "Teachers adapt lessons as students use chatbots to study.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Emily Stone",
+      "published_date": "2026-12-01T08:00:00-05:00",
+      "uri": "nyt://article/technology-002",
+      "multimedia": [
+        {
+          "url": "https://picsum.photos/seed/technology2/600/400",
+          "caption": "technology"
+        }
+      ],
+      "id": 3
+    },
+    {
+      "section": "sports",
+      "title": "A Last-Minute Goal Decides the Derby",
+      "abstract": "Fans celebrated late into the night after a dramatic finish.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Marco Esposito",
+      "published_date": "2026-12-01T08:00:00-05:00",
+      "uri": "nyt://article/sports-001",
+      "multimedia": [
+        {
+          "url": "https://picsum.photos/seed/sports1/600/400",
+          "caption": "sports"
+        }
+      ],
+      "id": 4
+    },
+    {
+      "section": "business",
+      "title": "Coffee Prices Hit a Ten-Year High",
+      "abstract": "Poor harvests in key regions push costs up for roasters and cafes.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Paul Martin",
+      "published_date": "2026-12-01T08:00:00-05:00",
+      "uri": "nyt://article/business-002",
+      "multimedia": [
+        {
+          "url": "https://picsum.photos/seed/business2/600/400",
+          "caption": "business"
+        }
+      ],
+      "id": 5
+    }
+  ]
+}

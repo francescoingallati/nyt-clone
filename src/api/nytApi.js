@@ -6,3 +6,8 @@ export async function getTopStories(section) {
   const response = await axios.get(`${BASE_URL}/${section}.json`);
   return response.data.results;
 }
+
+export async function getMostPopular() {
+  const response = await axios.get(`${BASE_URL}/mostpopular.json`);
+  return response.data.results;
+}

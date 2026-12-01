@@ -26,7 +26,7 @@ function Home() {
           <ArticleCard key={article.uri} article={article} />
         ))}
       </section>
-      <Sidebar articles={articles.slice(0, 5)} />
+      <Sidebar />
     </div>
   );
 }
