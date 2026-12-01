@@ -31,3 +31,18 @@
   font-size: 0.75rem;
   text-transform: uppercase;
 }
+
+.save {
+  display: block;
+  margin-top: 0.5rem;
+  padding: 0;
+  background: none;
+  border: none;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  cursor: pointer;
+  color: var(--color-muted);
+}
+.save:hover {
+  color: var(--color-text);
+}
