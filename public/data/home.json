@@ -1,0 +1,67 @@
+{
+  "status": "OK",
+  "section": "home",
+  "num_results": 6,
+  "results": [
+    {
+      "section": "world",
+      "title": "Leaders Gather in Geneva for New Climate Talks",
+      "abstract": "Delegates from more than 100 countries meet to discuss emission targets for the next decade.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Anna Bianchi",
+      "published_date": "2026-12-01T08:00:00-05:00",
+      "uri": "nyt://article/demo-001",
+      "multimedia": [{ "url": "https://picsum.photos/seed/nyt1/600/400", "caption": "Geneva" }]
+    },
+    {
+      "section": "us",
+      "title": "Winter Storm Moves Across the Midwest",
+      "abstract": "Heavy snow and strong winds are expected to disrupt travel in several states through Thursday.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Mark Johnson",
+      "published_date": "2026-12-01T07:30:00-05:00",
+      "uri": "nyt://article/demo-002",
+      "multimedia": [{ "url": "https://picsum.photos/seed/nyt2/600/400", "caption": "Snow" }]
+    },
+    {
+      "section": "business",
+      "title": "Markets Rise as Inflation Slows",
+      "abstract": "Investors welcomed new data showing prices grew more slowly than expected last month.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Laura Chen",
+      "published_date": "2026-12-01T06:45:00-05:00",
+      "uri": "nyt://article/demo-003",
+      "multimedia": [{ "url": "https://picsum.photos/seed/nyt3/600/400", "caption": "Wall Street" }]
+    },
+    {
+      "section": "technology",
+      "title": "A New Generation of Smartphones Bets on Repairability",
+      "abstract": "Manufacturers are designing phones that users can fix at home, with replaceable batteries and screens.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By David Park",
+      "published_date": "2026-11-30T18:00:00-05:00",
+      "uri": "nyt://article/demo-004",
+      "multimedia": [{ "url": "https://picsum.photos/seed/nyt4/600/400", "caption": "Phone" }]
+    },
+    {
+      "section": "arts",
+      "title": "A Forgotten Painter Returns to the Spotlight",
+      "abstract": "A major retrospective brings together works unseen for decades.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Sofia Rossi",
+      "published_date": "2026-11-30T15:00:00-05:00",
+      "uri": "nyt://article/demo-005",
+      "multimedia": [{ "url": "https://picsum.photos/seed/nyt5/600/400", "caption": "Museum" }]
+    },
+    {
+      "section": "science",
+      "title": "Astronomers Spot a Rare Planet Orbiting Two Stars",
+      "abstract": "The discovery could help explain how planets form in complex star systems.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Elena Gomez",
+      "published_date": "2026-11-30T12:00:00-05:00",
+      "uri": "nyt://article/demo-006",
+      "multimedia": [{ "url": "https://picsum.photos/seed/nyt6/600/400", "caption": "Space" }]
+    }
+  ]
+}
