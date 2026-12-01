@@ -1,0 +1,52 @@
+{
+  "status": "OK",
+  "section": "business",
+  "num_results": 3,
+  "results": [
+    {
+      "section": "business",
+      "title": "Markets Rise as Inflation Slows",
+      "abstract": "Investors welcomed new data showing prices grew more slowly than expected.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Laura Chen",
+      "published_date": "2026-12-01T08:00:00-05:00",
+      "uri": "nyt://article/business-001",
+      "multimedia": [
+        {
+          "url": "https://picsum.photos/seed/business1/600/400",
+          "caption": "business"
+        }
+      ]
+    },
+    {
+      "section": "business",
+      "title": "Coffee Prices Hit a Ten-Year High",
+      "abstract": "Poor harvests in key regions push costs up for roasters and cafes.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Paul Martin",
+      "published_date": "2026-12-01T08:00:00-05:00",
+      "uri": "nyt://article/business-002",
+      "multimedia": [
+        {
+          "url": "https://picsum.photos/seed/business2/600/400",
+          "caption": "business"
+        }
+      ]
+    },
+    {
+      "section": "business",
+      "title": "Remote Work Reshapes Office Rentals",
+      "abstract": "Companies are trading large headquarters for smaller, flexible spaces.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Nina Patel",
+      "published_date": "2026-12-01T08:00:00-05:00",
+      "uri": "nyt://article/business-003",
+      "multimedia": [
+        {
+          "url": "https://picsum.photos/seed/business3/600/400",
+          "caption": "business"
+        }
+      ]
+    }
+  ]
+}

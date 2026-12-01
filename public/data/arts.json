@@ -1,0 +1,52 @@
+{
+  "status": "OK",
+  "section": "arts",
+  "num_results": 3,
+  "results": [
+    {
+      "section": "arts",
+      "title": "A Forgotten Painter Returns to the Spotlight",
+      "abstract": "A major retrospective brings together works unseen for decades.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Sofia Rossi",
+      "published_date": "2026-12-01T08:00:00-05:00",
+      "uri": "nyt://article/arts-001",
+      "multimedia": [
+        {
+          "url": "https://picsum.photos/seed/arts1/600/400",
+          "caption": "arts"
+        }
+      ]
+    },
+    {
+      "section": "arts",
+      "title": "Broadway Prepares for a Busy Winter Season",
+      "abstract": "Five new musicals open before the end of the year.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By James Lee",
+      "published_date": "2026-12-01T08:00:00-05:00",
+      "uri": "nyt://article/arts-002",
+      "multimedia": [
+        {
+          "url": "https://picsum.photos/seed/arts2/600/400",
+          "caption": "arts"
+        }
+      ]
+    },
+    {
+      "section": "arts",
+      "title": "The Novel Everyone Is Talking About",
+      "abstract": "A debut author's family saga tops the bestseller lists.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Clara Moore",
+      "published_date": "2026-12-01T08:00:00-05:00",
+      "uri": "nyt://article/arts-003",
+      "multimedia": [
+        {
+          "url": "https://picsum.photos/seed/arts3/600/400",
+          "caption": "arts"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "status": "OK",
+  "section": "us",
+  "num_results": 3,
+  "results": [
+    {
+      "section": "us",
+      "title": "Winter Storm Moves Across the Midwest",
+      "abstract": "Heavy snow and strong winds are expected to disrupt travel in several states.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Mark Johnson",
+      "published_date": "2026-12-01T08:00:00-05:00",
+      "uri": "nyt://article/us-001",
+      "multimedia": [
+        {
+          "url": "https://picsum.photos/seed/us1/600/400",
+          "caption": "us"
+        }
+      ]
+    },
+    {
+      "section": "us",
+      "title": "City Councils Debate New Housing Rules",
+      "abstract": "Local governments look for ways to lower rents without slowing construction.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Rachel Adams",
+      "published_date": "2026-12-01T08:00:00-05:00",
+      "uri": "nyt://article/us-002",
+      "multimedia": [
+        {
+          "url": "https://picsum.photos/seed/us2/600/400",
+          "caption": "us"
+        }
+      ]
+    },
+    {
+      "section": "us",
+      "title": "A Small Town Rebuilds Its Main Street",
+      "abstract": "After years of empty shops, a community bets on local businesses.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Tom Wilson",
+      "published_date": "2026-12-01T08:00:00-05:00",
+      "uri": "nyt://article/us-003",
+      "multimedia": [
+        {
+          "url": "https://picsum.photos/seed/us3/600/400",
+          "caption": "us"
+        }
+      ]
+    }
+  ]
+}

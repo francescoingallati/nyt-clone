@@ -1,0 +1,52 @@
+{
+  "status": "OK",
+  "section": "technology",
+  "num_results": 3,
+  "results": [
+    {
+      "section": "technology",
+      "title": "A New Generation of Smartphones Bets on Repairability",
+      "abstract": "Manufacturers design phones users can fix at home.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By David Park",
+      "published_date": "2026-12-01T08:00:00-05:00",
+      "uri": "nyt://article/technology-001",
+      "multimedia": [
+        {
+          "url": "https://picsum.photos/seed/technology1/600/400",
+          "caption": "technology"
+        }
+      ]
+    },
+    {
+      "section": "technology",
+      "title": "How AI Assistants Are Changing Homework",
+      "abstract": "Teachers adapt lessons as students use chatbots to study.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Emily Stone",
+      "published_date": "2026-12-01T08:00:00-05:00",
+      "uri": "nyt://article/technology-002",
+      "multimedia": [
+        {
+          "url": "https://picsum.photos/seed/technology2/600/400",
+          "caption": "technology"
+        }
+      ]
+    },
+    {
+      "section": "technology",
+      "title": "The Race to Build Cheaper Batteries",
+      "abstract": "Startups test new materials to make electric cars more affordable.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Ravi Kumar",
+      "published_date": "2026-12-01T08:00:00-05:00",
+      "uri": "nyt://article/technology-003",
+      "multimedia": [
+        {
+          "url": "https://picsum.photos/seed/technology3/600/400",
+          "caption": "technology"
+        }
+      ]
+    }
+  ]
+}

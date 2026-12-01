@@ -1,0 +1,52 @@
+{
+  "status": "OK",
+  "section": "science",
+  "num_results": 3,
+  "results": [
+    {
+      "section": "science",
+      "title": "Astronomers Spot a Rare Planet Orbiting Two Stars",
+      "abstract": "The discovery could explain how planets form in complex systems.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Elena Gomez",
+      "published_date": "2026-12-01T08:00:00-05:00",
+      "uri": "nyt://article/science-001",
+      "multimedia": [
+        {
+          "url": "https://picsum.photos/seed/science1/600/400",
+          "caption": "science"
+        }
+      ]
+    },
+    {
+      "section": "science",
+      "title": "Coral Reefs Show Signs of Recovery",
+      "abstract": "Scientists report new growth in areas damaged by heat waves.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Hannah Brooks",
+      "published_date": "2026-12-01T08:00:00-05:00",
+      "uri": "nyt://article/science-002",
+      "multimedia": [
+        {
+          "url": "https://picsum.photos/seed/science2/600/400",
+          "caption": "science"
+        }
+      ]
+    },
+    {
+      "section": "science",
+      "title": "Why We Dream, According to New Research",
+      "abstract": "A sleep study links dreams to how the brain stores memories.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Oliver Grant",
+      "published_date": "2026-12-01T08:00:00-05:00",
+      "uri": "nyt://article/science-003",
+      "multimedia": [
+        {
+          "url": "https://picsum.photos/seed/science3/600/400",
+          "caption": "science"
+        }
+      ]
+    }
+  ]
+}

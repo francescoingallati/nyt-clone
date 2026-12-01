@@ -11,7 +11,7 @@ function App() {
       <Routes>
         <Route element={<Layout />}>
           <Route path="/" element={<Home />} />
-          <Route path="/section/:name" element={<Section />} />
+          <Route path="/section/:slug" element={<Section />} />
           <Route path="/search" element={<Search />} />
           <Route path="/saved" element={<Saved />} />
         </Route>

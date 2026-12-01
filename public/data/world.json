@@ -1,0 +1,52 @@
+{
+  "status": "OK",
+  "section": "world",
+  "num_results": 3,
+  "results": [
+    {
+      "section": "world",
+      "title": "Leaders Gather in Geneva for New Climate Talks",
+      "abstract": "Delegates from more than 100 countries meet to discuss emission targets.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Anna Bianchi",
+      "published_date": "2026-12-01T08:00:00-05:00",
+      "uri": "nyt://article/world-001",
+      "multimedia": [
+        {
+          "url": "https://picsum.photos/seed/world1/600/400",
+          "caption": "world"
+        }
+      ]
+    },
+    {
+      "section": "world",
+      "title": "Elections in Brazil Draw Record Turnout",
+      "abstract": "Voters lined up for hours in a closely watched contest.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Lucas Ferreira",
+      "published_date": "2026-12-01T08:00:00-05:00",
+      "uri": "nyt://article/world-002",
+      "multimedia": [
+        {
+          "url": "https://picsum.photos/seed/world2/600/400",
+          "caption": "world"
+        }
+      ]
+    },
+    {
+      "section": "world",
+      "title": "Japan Opens a New High-Speed Rail Line",
+      "abstract": "The route cuts travel time between two major cities by an hour.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Yuki Tanaka",
+      "published_date": "2026-12-01T08:00:00-05:00",
+      "uri": "nyt://article/world-003",
+      "multimedia": [
+        {
+          "url": "https://picsum.photos/seed/world3/600/400",
+          "caption": "world"
+        }
+      ]
+    }
+  ]
+}

@@ -1,15 +1,32 @@
+import { useState, useEffect } from 'react';
 import { useParams } from 'react-router-dom';
-import mockArticles from '../data/mockArticles';
+import { getTopStories } from '../api/nytApi';
 import ArticleCard from '../components/ArticleCard';
+import sections from '../utils/sections';
 
 function Section() {
-  const { name } = useParams();
-  const articles = mockArticles.filter((a) => a.section === name);
+  const { slug } = useParams();
+  const [articles, setArticles] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState(null);
+
+  const label = sections.find((s) => s.slug === slug)?.label ?? slug;
+
+  useEffect(() => {
+    setLoading(true);
+    setError(null);
+    getTopStories(slug)
+      .then((data) => setArticles(data))
+      .catch(() => setError('Sezione non trovata.'))
+      .finally(() => setLoading(false));
+  }, [slug]);
+
+  if (loading) return <p>Caricamento...</p>;
+  if (error) return <p>{error}</p>;
 
   return (
     <>
-      <h2>Sezione: {name}</h2>
-      {articles.length === 0 && <p>Nessun articolo in questa sezione.</p>}
+      <h2>{label}</h2>
       {articles.map((article) => (
         <ArticleCard key={article.uri} article={article} />
       ))}

@@ -1,0 +1,52 @@
+{
+  "status": "OK",
+  "section": "sports",
+  "num_results": 3,
+  "results": [
+    {
+      "section": "sports",
+      "title": "A Last-Minute Goal Decides the Derby",
+      "abstract": "Fans celebrated late into the night after a dramatic finish.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Marco Esposito",
+      "published_date": "2026-12-01T08:00:00-05:00",
+      "uri": "nyt://article/sports-001",
+      "multimedia": [
+        {
+          "url": "https://picsum.photos/seed/sports1/600/400",
+          "caption": "sports"
+        }
+      ]
+    },
+    {
+      "section": "sports",
+      "title": "The Marathon Season Ends With a New Record",
+      "abstract": "An unexpected runner broke the course record by 40 seconds.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Sarah Kim",
+      "published_date": "2026-12-01T08:00:00-05:00",
+      "uri": "nyt://article/sports-002",
+      "multimedia": [
+        {
+          "url": "https://picsum.photos/seed/sports2/600/400",
+          "caption": "sports"
+        }
+      ]
+    },
+    {
+      "section": "sports",
+      "title": "Young Tennis Star Wins Her First Title",
+      "abstract": "The 18-year-old beat three seeded players on her way to the trophy.",
+      "url": "https://www.nytimes.com/",
+      "byline": "By Diego Alvarez",
+      "published_date": "2026-12-01T08:00:00-05:00",
+      "uri": "nyt://article/sports-003",
+      "multimedia": [
+        {
+          "url": "https://picsum.photos/seed/sports3/600/400",
+          "caption": "sports"
+        }
+      ]
+    }
+  ]
+}
