@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Libre+Baskerville:wght@400;700&display=swap');
+
+:root {
+  --font-logo: 'UnifrakturMaguntia', serif;
+  --font-serif: 'Libre Baskerville', Georgia, serif;
+  --font-sans: Helvetica, Arial, sans-serif;
+  --color-text: #121212;
+  --color-muted: #5a5a5a;
+  --color-border: #dfdfdf;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--font-serif);
+  color: var(--color-text);
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
