@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { searchArticles } from '../api/nytApi';
-import ArticleCard from '../components/ArticleCard';
+import ArticleCard from '../components/articles/ArticleCard';
 import styles from './Search.module.css';
 
 function Search() {

@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { getMostPopular } from '../api/nytApi';
+import { getMostPopular } from '../../api/nytApi';
 import styles from './Sidebar.module.css';
 
 function Sidebar() {

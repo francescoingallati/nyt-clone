@@ -1,16 +1,54 @@
-# React + Vite
+# NYT Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Clone della home page del New York Times realizzato in React come progetto del master.
 
-Currently, two official plugins are available:
+**Demo:** (link al deploy)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Funzionalità
 
-## React Compiler
+- Home con articolo principale, elenco notizie e sidebar "Più letti"
+- Pagine per sezione (U.S., World, Business, Arts, Tech, Science, Sports)
+- Ricerca articoli per titolo e descrizione
+- Salvataggio articoli con pagina "Salvati", persistente dopo il ricarico
+- Tema chiaro e scuro, persistente dopo il ricarico
+- Iscrizione alla newsletter con validazione dell'email
+- Layout responsive
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tecnologie
 
-## Expanding the ESLint configuration
+- **React** con **Vite**
+- **React Router** per la navigazione tra le pagine
+- **Axios** per le richieste HTTP
+- **Redux Toolkit** per gli articoli salvati
+- **Context API** per il tema
+- **CSS Modules** e variabili CSS per lo stile
+- **localStorage** per la persistenza dei dati
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Struttura
+
+```
+src/
+  api/          chiamate HTTP (nytApi.js)
+  components/
+    layout/     Header, TopBar, Masthead, SectionNav, Footer, Layout, NewsletterForm
+    articles/   ArticleCard, HeroArticle, Sidebar
+  context/      ThemeContext
+  pages/        Home, Section, Search, Saved
+  store/        store Redux e savedSlice
+  styles/       stili globali
+  utils/        elenco delle sezioni
+public/data/    dati in formato NYT
+```
+
+## Nota sui dati
+
+Il portale developer.nytimes.com non accetta più nuove registrazioni, quindi non è possibile ottenere una chiave API. L'app legge file JSON locali (`public/data/`) con lo stesso formato delle risposte ufficiali di Top Stories e Most Popular, tramite vere richieste Axios.
+
+Tutte le chiamate sono in `src/api/nytApi.js`: per passare all'API reale basta modificare quel file (indirizzo e chiave), senza toccare componenti e pagine.
+
+## Avvio in locale
+
+```
+npm install
+npm run dev
+```

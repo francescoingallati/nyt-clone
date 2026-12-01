@@ -1,6 +1,6 @@
 import { NavLink } from 'react-router-dom';
 import styles from './Masthead.module.css';
-import { useTheme } from '../context/ThemeContext';
+import { useTheme } from '../../context/ThemeContext'
 
 function Masthead() {
   const today = new Date().toLocaleDateString('it-IT', {

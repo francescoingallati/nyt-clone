@@ -1,5 +1,5 @@
 import { useDispatch, useSelector } from 'react-redux';
-import { toggleSaved } from '../store/savedSlice';
+import { toggleSaved } from '../../store/savedSlice';
 import styles from './ArticleCard.module.css';
 
 function ArticleCard({ article }) {

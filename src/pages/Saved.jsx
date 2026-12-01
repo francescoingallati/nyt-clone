@@ -1,5 +1,5 @@
 import { useSelector } from 'react-redux';
-import ArticleCard from '../components/ArticleCard';
+import ArticleCard from '../components/articles/ArticleCard';
 
 function Saved() {
   const saved = useSelector((state) => state.saved);

@@ -1,8 +1,8 @@
 import { useState, useEffect } from 'react';
 import { getTopStories } from '../api/nytApi';
-import ArticleCard from '../components/ArticleCard';
-import HeroArticle from '../components/HeroArticle';
-import Sidebar from '../components/Sidebar';
+import ArticleCard from '../components/articles/ArticleCard';
+import HeroArticle from '../components/articles/HeroArticle';
+import Sidebar from '../components/articles/Sidebar';
 import styles from './Home.module.css';
 
 function Home() {

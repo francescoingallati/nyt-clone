@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom';
-import sections from '../utils/sections';
+import sections from '../../utils/sections'
 import styles from './SectionNav.module.css';
 
 function SectionNav() {
