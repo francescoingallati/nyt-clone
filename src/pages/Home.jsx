@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { getTopStories } from '../api/nytApi';
 import ArticleCard from '../components/ArticleCard';
+import HeroArticle from '../components/HeroArticle';
 import Sidebar from '../components/Sidebar';
 import styles from './Home.module.css';
 
@@ -22,7 +23,8 @@ function Home() {
   return (
     <div className={styles.home}>
       <section>
-        {articles.map((article) => (
+        {articles.length > 0 && <HeroArticle article={articles[0]} />}
+        {articles.slice(1).map((article) => (
           <ArticleCard key={article.uri} article={article} />
         ))}
       </section>

@@ -1,0 +1,13 @@
+.hero {
+  border-bottom: 2px solid var(--color-text);
+  margin-bottom: 1rem;
+}
+.image {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  display: block;
+}
+.hero h3 {
+  font-size: 2rem;
+}
