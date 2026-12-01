@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import mockArticles from '../data/mockArticles';
+import { searchArticles } from '../api/nytApi';
 import ArticleCard from '../components/ArticleCard';
 import styles from './Search.module.css';
 
@@ -7,15 +7,25 @@ function Search() {
   const [query, setQuery] = useState('');
   const [results, setResults] = useState([]);
   const [searched, setSearched] = useState(false);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState(null);
 
-  function handleSubmit(e) {
+  async function handleSubmit(e) {
     e.preventDefault();
-    const text = query.trim().toLowerCase();
+    const text = query.trim();
     if (!text) return;
-    setResults(
-      mockArticles.filter((a) => a.title.toLowerCase().includes(text))
-    );
-    setSearched(true);
+
+    setLoading(true);
+    setError(null);
+    try {
+      const data = await searchArticles(text);
+      setResults(data);
+    } catch {
+      setError('Ricerca non riuscita. Riprova.');
+    } finally {
+      setLoading(false);
+      setSearched(true);
+    }
   }
 
   return (
@@ -29,9 +39,13 @@ function Search() {
           onChange={(e) => setQuery(e.target.value)}
           placeholder="Cerca un articolo..."
         />
-        <button className={styles.button} type="submit">Cerca</button>
+        <button className={styles.button} type="submit" disabled={loading}>
+          {loading ? 'Cerco...' : 'Cerca'}
+        </button>
       </form>
-      {searched && results.length === 0 && (
+
+      {error && <p>{error}</p>}
+      {searched && !loading && !error && results.length === 0 && (
         <p>Nessun risultato per "{query}".</p>
       )}
       {results.map((article) => (
