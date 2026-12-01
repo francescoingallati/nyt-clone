@@ -7,6 +7,7 @@
   --color-text: #121212;
   --color-muted: #5a5a5a;
   --color-border: #dfdfdf;
+  --color-bg: #ffffff;
 }
 
 * { box-sizing: border-box; }
@@ -15,10 +16,18 @@ body {
   margin: 0;
   font-family: var(--font-serif);
   color: var(--color-text);
+  background: var(--color-bg);
 }
 
 main {
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 1rem;
+}
+
+[data-theme='dark'] {
+  --color-bg: #121212;
+  --color-text: #e8e8e8;
+  --color-muted: #a0a0a0;
+  --color-border: #333333;
 }

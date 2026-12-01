@@ -21,7 +21,7 @@
 .button {
   padding: 0.6rem 1rem;
   background: var(--color-text);
-  color: #fff;
+  color: var(--color-bg);
   border: none;
   font-weight: bold;
   cursor: pointer;

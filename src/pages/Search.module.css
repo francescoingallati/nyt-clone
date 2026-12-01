@@ -12,7 +12,7 @@
 .button {
   padding: 0.7rem 1.5rem;
   background: var(--color-text);
-  color: #fff;
+  color: var(--color-bg);
   border: none;
   font-family: var(--font-sans);
   font-weight: bold;
