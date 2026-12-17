@@ -2,7 +2,8 @@
 
 Clone della home page del New York Times realizzato in React come progetto del master.
 
-**Demo:** (link al deploy)
+- **Demo:** https://nyt-clone-francesco.netlify.app
+- **Codice:** https://github.com/francescoingallati/nyt-clone
 
 ## Funzionalità
 
@@ -12,6 +13,8 @@ Clone della home page del New York Times realizzato in React come progetto del m
 - Salvataggio articoli con pagina "Salvati", persistente dopo il ricarico
 - Tema chiaro e scuro, persistente dopo il ricarico
 - Iscrizione alla newsletter con validazione dell'email
+- Login didattico (nome + email salvati solo nel browser) che protegge la pagina "Salvati"
+- Pagina 404 per gli indirizzi inesistenti
 - Layout responsive
 
 ## Tecnologie
@@ -19,7 +22,7 @@ Clone della home page del New York Times realizzato in React come progetto del m
 - **React** con **Vite**
 - **React Router** per la navigazione tra le pagine
 - **Axios** per le richieste HTTP
-- **Redux Toolkit** per gli articoli salvati
+- **Redux Toolkit** per gli articoli salvati e il login
 - **Context API** per il tema
 - **CSS Modules** e variabili CSS per lo stile
 - **localStorage** per la persistenza dei dati
@@ -29,15 +32,16 @@ Clone della home page del New York Times realizzato in React come progetto del m
 ```
 src/
   api/          chiamate HTTP (nytApi.js)
-  components/
+  components/   ProtectedRoute (accesso a /saved solo dopo il login)
     layout/     Header, TopBar, Masthead, SectionNav, Footer, Layout, NewsletterForm
     articles/   ArticleCard, HeroArticle, Sidebar
   context/      ThemeContext
-  pages/        Home, Section, Search, Saved
-  store/        store Redux e savedSlice
+  pages/        Home, Section, Search, Saved, Login
+  store/        store Redux, savedSlice e authSlice
   styles/       stili globali
   utils/        elenco delle sezioni
 public/data/    dati in formato NYT
+public/_redirects  regola per Netlify (le rotte di React funzionano anche ricaricando)
 ```
 
 ## Nota sui dati
@@ -52,3 +56,7 @@ Tutte le chiamate sono in `src/api/nytApi.js`: per passare all'API reale basta m
 npm install
 npm run dev
 ```
+
+## Deploy
+
+Il sito è pubblicato su Netlify, collegato al repository GitHub: a ogni `git push` sul ramo `main` Netlify esegue `npm run build` e pubblica la cartella `dist`.
