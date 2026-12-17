@@ -7,6 +7,8 @@
   border-bottom: 3px double var(--color-text);
   font-family: var(--font-sans);
   font-size: 0.85rem;
+  overflow-x: auto;
+  white-space: nowrap;
 }
 .link {
   color: var(--color-text);
@@ -15,4 +17,11 @@
 .active {
   font-weight: bold;
   text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .nav {
+    justify-content: flex-start;
+    padding: 0.6rem 1rem;
+  }
 }

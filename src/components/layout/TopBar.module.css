@@ -10,3 +10,16 @@
   text-decoration: none;
   font-weight: bold;
 }
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.logout {
+  background: none;
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  cursor: pointer;
+  font-size: 0.8rem;
+}
