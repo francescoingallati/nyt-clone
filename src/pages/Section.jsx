@@ -10,23 +10,26 @@ function Section() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
 
-  const label = sections.find((s) => s.slug === slug)?.label ?? slug;
+  const section = sections.find((s) => s.slug === slug);
 
   useEffect(() => {
+    if (!section) return;
+
     setLoading(true);
     setError(null);
     getTopStories(slug)
       .then((data) => setArticles(data))
       .catch(() => setError('Sezione non trovata.'))
       .finally(() => setLoading(false));
-  }, [slug]);
+  }, [section]);
 
+  if (!section) return <p>Sezione non trovata.</p>;
   if (loading) return <p>Caricamento...</p>;
   if (error) return <p>{error}</p>;
 
   return (
     <>
-      <h2>{label}</h2>
+      <h2>{section.label}</h2>
       {articles.map((article) => (
         <ArticleCard key={article.uri} article={article} />
       ))}
