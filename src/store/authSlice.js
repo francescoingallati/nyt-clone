@@ -7,11 +7,9 @@ const authSlice = createSlice({
   reducers: {
     login(state, action) {
       state.user = action.payload;
-      saveToStorage('user', action.payload);
     },
     logout(state) {
       state.user = null;
-      saveToStorage('user', null);
     },
   },
 });

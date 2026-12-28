@@ -16,7 +16,9 @@ const store = configureStore({
 });
 
 store.subscribe(() => {
-  saveToStorage('saved', store.getState().saved);
+  const { saved, auth } = store.getState();
+  saveToStorage('saved', saved);
+  saveToStorage('user', auth.user);
 });
 
 export default store;
