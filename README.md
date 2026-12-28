@@ -39,7 +39,8 @@ src/
   pages/        Home, Section, Search, Saved, Login
   store/        store Redux, savedSlice e authSlice
   styles/       stili globali
-  utils/        elenco delle sezioni
+  hooks/        useArticles, useTheme
+  utils/        sezioni, localStorage, controllo email
 public/data/    dati in formato NYT
 public/_redirects  regola per Netlify (le rotte di React funzionano anche ricaricando)
 ```

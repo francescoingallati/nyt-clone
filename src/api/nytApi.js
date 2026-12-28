@@ -1,4 +1,5 @@
 import axios from 'axios';
+import sections from '../utils/sections';
 
 const BASE_URL = '/data';
 
@@ -12,14 +13,20 @@ export async function getMostPopular() {
   return response.data.results;
 }
 
-const SECTIONS = ['home', 'us', 'world', 'business', 'arts', 'technology', 'science', 'sports'];
+const SECTIONS = ['home', ...sections.map((s) => s.slug)];
 
 export async function searchArticles(query) {
-  const responses = await Promise.all(
-    SECTIONS.map((s) => axios.get(`${BASE_URL}/${s}.json`))
+  const responses = await Promise.allSettled(
+    SECTIONS.map((s) => getTopStories(s))
   );
-  const all = responses.flatMap((r) => r.data.results);
-  const unique = all.filter((a, i) => all.findIndex((b) => b.title === a.title) === i);
+  const loaded = responses
+    .filter((r) => r.status === 'fulfilled' && Array.isArray(r.value))
+    .map((r) => r.value);
+
+  if (loaded.length === 0) throw new Error('Nessuna sezione disponibile');
+
+  const all = loaded.flat();
+  const unique = all.filter((a, i) => all.findIndex((b) => b.uri === a.uri) === i);
   const text = query.toLowerCase();
   return unique.filter(
     (a) => a.title.toLowerCase().includes(text) || a.abstract.toLowerCase().includes(text)

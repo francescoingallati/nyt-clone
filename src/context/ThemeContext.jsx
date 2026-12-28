@@ -1,13 +1,15 @@
-import { createContext, useContext, useState, useEffect } from 'react';
-
-const ThemeContext = createContext();
+import { useState, useEffect } from 'react';
+import { ThemeContext } from '../hooks/useTheme';
+import { loadFromStorage, saveToStorage } from '../utils/storage';
 
 export function ThemeProvider({ children }) {
-  const [theme, setTheme] = useState(() => localStorage.getItem('theme') || 'light');
+  const [theme, setTheme] = useState(() =>
+    loadFromStorage('theme', 'light') === 'dark' ? 'dark' : 'light'
+  );
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
-    localStorage.setItem('theme', theme);
+    saveToStorage('theme', theme);
   }, [theme]);
 
   function toggleTheme() {
@@ -19,8 +21,4 @@ export function ThemeProvider({ children }) {
       {children}
     </ThemeContext.Provider>
   );
-}
-
-export function useTheme() {
-  return useContext(ThemeContext);
 }

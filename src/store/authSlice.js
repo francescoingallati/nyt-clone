@@ -1,18 +1,18 @@
 import { createSlice } from '@reduxjs/toolkit';
+import { loadFromStorage } from '../utils/storage';
 
-const savedUser = JSON.parse(localStorage.getItem('user'));
+const stored = loadFromStorage('user', null);
+const savedUser = typeof stored?.name === 'string' ? stored : null;
 
 const authSlice = createSlice({
   name: 'auth',
-  initialState: { user: savedUser },   
+  initialState: { user: savedUser },
   reducers: {
     login(state, action) {
       state.user = action.payload;
-      localStorage.setItem('user', JSON.stringify(action.payload));
     },
     logout(state) {
       state.user = null;
-      localStorage.removeItem('user');
     },
   },
 });

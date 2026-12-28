@@ -1,8 +1,9 @@
 import { configureStore } from '@reduxjs/toolkit';
 import savedReducer from './savedSlice';
 import authReducer from './authSlice';
+import { loadFromStorage, saveToStorage } from '../utils/storage';
 
-const stored = localStorage.getItem('saved');
+const stored = loadFromStorage('saved', []);
 
 const store = configureStore({
   reducer: {
@@ -10,12 +11,14 @@ const store = configureStore({
     auth: authReducer,
   },
   preloadedState: {
-    saved: stored ? JSON.parse(stored) : [],
+    saved: Array.isArray(stored) ? stored : [],
   },
 });
 
 store.subscribe(() => {
-  localStorage.setItem('saved', JSON.stringify(store.getState().saved));
+  const { saved, auth } = store.getState();
+  saveToStorage('saved', saved);
+  saveToStorage('user', auth.user);
 });
 
 export default store;
