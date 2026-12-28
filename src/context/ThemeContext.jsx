@@ -1,13 +1,16 @@
 import { createContext, useContext, useState, useEffect } from 'react';
+import { loadFromStorage, saveToStorage } from '../utils/storage';
 
 const ThemeContext = createContext();
 
 export function ThemeProvider({ children }) {
-  const [theme, setTheme] = useState(() => localStorage.getItem('theme') || 'light');
+  const [theme, setTheme] = useState(() =>
+    loadFromStorage('theme', 'light') === 'dark' ? 'dark' : 'light'
+  );
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
-    localStorage.setItem('theme', theme);
+    saveToStorage('theme', theme);
   }, [theme]);
 
   function toggleTheme() {
