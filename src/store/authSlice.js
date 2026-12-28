@@ -1,9 +1,12 @@
 import { createSlice } from '@reduxjs/toolkit';
 import { loadFromStorage, saveToStorage } from '../utils/storage';
 
+const stored = loadFromStorage('user', null);
+const savedUser = typeof stored?.name === 'string' ? stored : null;
+
 const authSlice = createSlice({
   name: 'auth',
-  initialState: { user: loadFromStorage('user', null) },
+  initialState: { user: savedUser },
   reducers: {
     login(state, action) {
       state.user = action.payload;
