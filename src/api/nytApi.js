@@ -1,4 +1,5 @@
 import axios from 'axios';
+import sections from '../utils/sections';
 
 const BASE_URL = '/data';
 
@@ -12,7 +13,7 @@ export async function getMostPopular() {
   return response.data.results;
 }
 
-const SECTIONS = ['home', 'us', 'world', 'business', 'arts', 'technology', 'science', 'sports'];
+const SECTIONS = ['home', ...sections.map((s) => s.slug)];
 
 export async function searchArticles(query) {
   const responses = await Promise.all(

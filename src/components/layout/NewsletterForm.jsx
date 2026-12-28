@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import styles from './NewsletterForm.module.css';
+import { isValidEmail } from '../../utils/validation';
 
 function NewsletterForm() {
   const [email, setEmail] = useState('');
@@ -8,15 +9,14 @@ function NewsletterForm() {
 
   function handleSubmit(e) {
     e.preventDefault();
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
     if (!email.trim()) {
       setError('Inserisci la tua email.');
       return;
     }
-    if (!emailRegex.test(email)) {
+    if (!isValidEmail(email)) {
       setError('Email non valida.');
-      return;
+      return
     }
 
     setError('');

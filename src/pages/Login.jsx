@@ -3,6 +3,7 @@ import { useDispatch } from 'react-redux';
 import { useNavigate, useLocation } from 'react-router-dom';
 import { login } from '../store/authSlice';
 import styles from './Login.module.css';
+import { isValidEmail } from '../utils/validation';
 
 function Login() {
   const [name, setName] = useState('');
@@ -22,7 +23,7 @@ function Login() {
       setError('Inserisci il tuo nome.');
       return;
     }
-    if (!/^\S+@\S+\.\S+$/.test(email)) {
+    if (!isValidEmail(email)) {
       setError('Inserisci un indirizzo email valido.');
       return;
     }
