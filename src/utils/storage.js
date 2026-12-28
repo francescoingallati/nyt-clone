@@ -11,5 +11,6 @@ export function saveToStorage(key, value) {
   try {
     localStorage.setItem(key, JSON.stringify(value));
   } catch {
+    // spazio pieno o storage bloccato: l'app continua senza salvare
   }
 }
