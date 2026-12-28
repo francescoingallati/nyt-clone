@@ -16,7 +16,7 @@ function NewsletterForm() {
     }
     if (!isValidEmail(email)) {
       setError('Email non valida.');
-      return
+      return;
     }
 
     setError('');

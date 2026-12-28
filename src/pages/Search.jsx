@@ -44,6 +44,7 @@ function Search() {
         </button>
       </form>
 
+      {error && <p>{error}</p>}
       {lastQuery && !loading && !error && results.length === 0 && (
         <p>Nessun risultato per "{lastQuery}".</p>
       )}
