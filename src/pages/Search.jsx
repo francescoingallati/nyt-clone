@@ -6,7 +6,7 @@ import styles from './Search.module.css';
 function Search() {
   const [query, setQuery] = useState('');
   const [results, setResults] = useState([]);
-  const [searched, setSearched] = useState(false);
+  const [lastQuery, setLastQuery] = useState('');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
 
@@ -24,7 +24,7 @@ function Search() {
       setError('Ricerca non riuscita. Riprova.');
     } finally {
       setLoading(false);
-      setSearched(true);
+      setLastQuery(text);
     }
   }
 
@@ -44,9 +44,8 @@ function Search() {
         </button>
       </form>
 
-      {error && <p>{error}</p>}
-      {searched && !loading && !error && results.length === 0 && (
-        <p>Nessun risultato per "{query}".</p>
+      {lastQuery && !loading && !error && results.length === 0 && (
+        <p>Nessun risultato per "{lastQuery}".</p>
       )}
       {results.map((article) => (
         <ArticleCard key={article.uri} article={article} />
