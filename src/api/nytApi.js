@@ -20,7 +20,7 @@ export async function searchArticles(query) {
     SECTIONS.map((s) => axios.get(`${BASE_URL}/${s}.json`))
   );
   const all = responses.flatMap((r) => r.data.results);
-  const unique = all.filter((a, i) => all.findIndex((b) => b.title === a.title) === i);
+  const unique = all.filter((a, i) => all.findIndex((b) => b.uri === a.uri) === i);
   const text = query.toLowerCase();
   return unique.filter(
     (a) => a.title.toLowerCase().includes(text) || a.abstract.toLowerCase().includes(text)
