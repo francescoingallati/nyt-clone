@@ -22,6 +22,7 @@ function Search() {
       setResults(data);
     } catch {
       setError('Ricerca non riuscita. Riprova.');
+      setResults([]);
     } finally {
       setLoading(false);
       setLastQuery(text);
