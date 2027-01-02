@@ -12,11 +12,6 @@ export async function getTopStories(section) {
   return results;
 }
 
-export async function getMostPopular() {
-  const response = await axios.get(`${BASE_URL}/mostpopular.json`);
-  return response.data.results;
-}
-
 const SECTIONS = ['home', ...sections.map((s) => s.slug)];
 
 export async function searchArticles(query) {

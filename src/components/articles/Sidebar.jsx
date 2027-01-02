@@ -1,19 +1,14 @@
-import { useState, useEffect } from 'react';
-import { getMostPopular } from '../../api/nytApi';
+import useArticles from '../../hooks/useArticles';
 import styles from './Sidebar.module.css';
 
 function Sidebar() {
-  const [articles, setArticles] = useState([]);
-
-  useEffect(() => {
-    getMostPopular()
-      .then((data) => setArticles(data))
-      .catch(() => setArticles([]));
-  }, []);
+  const { articles, loading, error } = useArticles('mostpopular');
 
   return (
     <aside className={styles.sidebar}>
       <h2 className={styles.heading}>Più letti</h2>
+      {loading && <p>Caricamento...</p>}
+      {error && <p>{error}</p>}
       <ol className={styles.list}>
         {articles.map((article) => (
           <li key={article.uri}>
