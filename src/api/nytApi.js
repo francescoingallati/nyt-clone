@@ -5,7 +5,11 @@ const BASE_URL = '/data';
 
 export async function getTopStories(section) {
   const response = await axios.get(`${BASE_URL}/${section}.json`);
-  return response.data.results;
+  const { results } = response.data;
+  if (!Array.isArray(results)) {
+    throw new Error(`Elenco articoli mancante: ${section}`);
+  }
+  return results;
 }
 
 export async function getMostPopular() {
@@ -20,7 +24,7 @@ export async function searchArticles(query) {
     SECTIONS.map((s) => getTopStories(s))
   );
   const loaded = responses
-    .filter((r) => r.status === 'fulfilled' && Array.isArray(r.value))
+    .filter((r) => r.status === 'fulfilled')
     .map((r) => r.value);
 
   if (loaded.length === 0) throw new Error('Nessuna sezione disponibile');
